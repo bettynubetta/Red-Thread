@@ -20,6 +20,10 @@ app.use((req, res, next) => {
   next();
 });
 
+app.get("/", (_req, res) => {
+  res.send("Red Thread AI backend is running.");
+});
+
 app.get("/api/health", (_req, res) => {
   res.json({ ok: true, service: "red-thread-ai" });
 });
